@@ -1,0 +1,38 @@
+{
+  "name": "valida-cnpj-alfanumerico",
+  "version": "1.0.0",
+  "description": "Validação, formatação e geração de CNPJ alfanumérico (e numérico) conforme a IN RFB nº 2.229/2024 — algoritmo oficial da Receita Federal, zero dependências, funciona em Node.js e navegador.",
+  "main": "cnpj.js",
+  "scripts": {
+    "test": "node tests/test-cnpj.js"
+  },
+  "keywords": [
+    "cnpj",
+    "cnpj-alfanumerico",
+    "cnpj-com-letras",
+    "validador",
+    "validacao",
+    "receita-federal",
+    "in-rfb-2229",
+    "digito-verificador",
+    "brasil"
+  ],
+  "author": "CNPJcomLetras.com.br <contato@cnpjcomletras.com.br> (https://cnpjcomletras.com.br)",
+  "license": "MIT",
+  "homepage": "https://cnpjcomletras.com.br",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andrehenrique311085-debug/valida-cnpj-alfanumerico.git"
+  },
+  "bugs": {
+    "url": "https://github.com/andrehenrique311085-debug/valida-cnpj-alfanumerico/issues"
+  },
+  "files": [
+    "cnpj.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=12"
+  }
+}
